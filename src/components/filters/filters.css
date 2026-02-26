@@ -1,0 +1,69 @@
+.filters-container {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 10px 0;
+  display: flex;    
+  justify-content: center;
+
+}
+
+:root {
+    --global-component-margin: 10px 0;
+}
+
+.select-container {
+  margin: var(--global-component-margin);
+}
+
+.filters-container select {
+  padding: 8px 12px;
+  font-size: 1rem;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.filters-container select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+.button-container {
+    margin: var(--global-component-margin);
+}
+
+.button-container button {
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+@media screen and (max-width: 768px) {
+    .select-container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+.button-container button:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+}
+
+.button-container button:focus {
+  outline: none;
+}
+
+.filters-container select:first-child {
+  margin-left: 0;
+}
